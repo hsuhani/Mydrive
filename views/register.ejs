@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" rel="stylesheet" />
+
+  </head>
+  <body class="bg-white-200 dark:bg-gray-800 h-screen w-screen display flex item-center justify-center">
+    
+<form class="w-96" action="/user/register" method="POST" class="space-y-6">
+  <div>
+    <label for="username" class="block mb-2 text-sm font-medium text-gray-900">Username</label>
+    <input type="text" id="username" name="username" placeholder="Enter username" required
+           class="bg-gray-50 border border-gray-300 rounded-md p-2 w-full" />
+  </div>
+  <div>
+    <label for="email" class="block mb-2 text-sm font-medium text-gray-900">Email</label>
+    <input type="email" id="email" name="email" placeholder="Enter email" required
+           class="bg-gray-50 border border-gray-300 rounded-md p-2 w-full" />
+  </div>
+  <div>
+    <label for="password" class="block mb-2 text-sm font-medium text-gray-900">Password</label>
+    <input type="password" id="password" name="password" placeholder="Enter password" required
+           class="bg-gray-50 border border-gray-300 rounded-md p-2 w-full" />
+  </div>
+  <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700">
+    Register User
+  </button>
+</form>
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+
+  </body>
+</html>
